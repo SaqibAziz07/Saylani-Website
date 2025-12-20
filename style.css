@@ -267,12 +267,14 @@ button.nav_btn2 {
 /* DONATION SECTION STYLES STARTS HERE */
 
 .donation_section {
-    width: 90%;
-    height: 120px;
-    background-color: #F0FCDB;
+    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
+    /* flex-wrap: wrap; */
+    width: 90%;
+    height: 120px;
+    background-color: #F0FCDB;
     gap: 20px;
     padding: 20px;
     margin: 0px auto;
@@ -281,6 +283,50 @@ button.nav_btn2 {
 }
 .donation_section1{
     display: flex;
+}
+
+.donation_section2 {
+    display: flex;
+    gap: 15px;
+}
+
+.donation {
+    background-color: #fff;
+    color: #232323;
+    height: 50px;
+    padding: 0px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    white-space: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.donation:hover{
+    animation: hover 0.2s  ease-in forwards;
+}
+
+@keyframes hover {
+    0% {
+        background-color: #fff;
+        color: #232323;
+    }
+
+    100% {
+        background-color: #464646;
+        color: #fff;
+        transform: scale(1.10);
+    }
+}
+
+.donation_input{
+    height: 3.5rem;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
 }
 
 .donation_btn1{
@@ -313,37 +359,7 @@ button.nav_btn2 {
     text-align: center;
 }
 
-.donation {
-    background-color: #fff;
-    color: #232323;
-    height: 70%;
-    padding: 0px 18px;
-    border-radius: 7px;
-    cursor: pointer;
-    white-space: nowrap;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: 600;
-    font-size: 14px;
-}
 
-.donation:hover{
-    animation: hover 0.2s  ease-in forwards;
-}
-
-@keyframes hover {
-    0% {
-        background-color: #fff;
-        color: #232323;
-    }
-
-    100% {
-        background-color: #464646;
-        color: #fff;
-        transform: scale(1.10);
-    }
-}
 
 .donation_btn9 {
     background-color: #8dc63f;
@@ -351,7 +367,7 @@ button.nav_btn2 {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 70%;
+    height: 50px;
     padding: 0px 18px;
     border-radius: 7px;
     cursor: pointer;
@@ -500,7 +516,9 @@ button.nav_btn2 {
 
 .hepatitis_section {
     display: flex;
-    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* align-items: flex-start; */
     gap: 50px;
     max-width: 1200px;
     margin: 50px auto;
