@@ -1,37 +1,18 @@
-const firstNav = document.querySelector(".first_nav");
-const secondNav = document.querySelector(".second_nav");
-const spacer = document.querySelector(".nav-spacer");
+// HAMBURGER
+    const hamburger = document.getElementById('hamburger-icon');
+    const navMenu = document.getElementById('mobile-nav');
 
-window.addEventListener("scroll", function() {
-    const scrollY = window.scrollY;
-    const firstHeight = firstNav.offsetHeight;
+    hamburger.addEventListener('click', () => {
+        // 'open' class ko toggle karega jo menu ko niche slide karegi
+        navMenu.classList.toggle('open');
+    });
 
-    if(scrollY > firstHeight) {
-        // Hide first_nav
-        firstNav.style.top = `-${firstHeight}px`;
-
-        // Fix second_nav
-        secondNav.classList.add("fixed");
-        secondNav.style.position = "fixed";
-        secondNav.style.top = "0";
-        secondNav.style.left = "0";
-        secondNav.style.width = "100%";
-
-        // Add spacer so hero section doesn't jump
-        spacer.style.height = secondNav.offsetHeight + "px";
-
-    } else {
-        // Show first_nav
-        firstNav.style.top = "0";
-
-        // Reset second_nav
-        secondNav.classList.remove("fixed");
-        secondNav.style.position = "relative";
-
-        // Remove spacer
-        spacer.style.height = "0";
-    }
-});
+    // Link par click karne ke baad menu band karne ke liye
+    document.querySelectorAll('.nav_items li').forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu.classList.remove('open');
+        });
+    });
 
 
 const textElement = document.getElementById("typing-text");
@@ -50,7 +31,7 @@ let typeSpeed = 150;
 
 function typeEffect() {
     const currentPhrase = phrases[phraseIndex];
-    
+
     if (isDeleting) {
         // Remove a character
         textElement.textContent = currentPhrase.substring(0, characterIndex - 1);
@@ -67,7 +48,7 @@ function typeEffect() {
     if (!isDeleting && characterIndex === currentPhrase.length) {
         // Pause at the end of a phrase
         isDeleting = true;
-        typeSpeed = 2000; 
+        typeSpeed = 2000;
     } else if (isDeleting && characterIndex === 0) {
         isDeleting = false;
         // Move to the next phrase
@@ -81,11 +62,11 @@ function typeEffect() {
 // Start the animation
 document.addEventListener("DOMContentLoaded", typeEffect);
 
-  const carousel = new bootstrap.Carousel('#mainCarousel', {
+const carousel = new bootstrap.Carousel('#mainCarousel', {
     interval: 4000,
     pause: 'hover',
     wrap: true
-  });
+});
 
 
 

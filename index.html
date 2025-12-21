@@ -26,18 +26,17 @@
     <header class="header">
         <nav class="first_nav">
             <div class="CountryFlag">
-                <p>International donors, visit your site.</p>
-                <img src="./images/uk.png" alt="uk">
-                <img src="./images/usa.png" alt="usa">
-                <img src="./images/canada.png" alt="canada">
-                <img src="./images/turkey.png" alt="turkey">
+                <h5>International donors, visit our site.</h5>
+                <div class="flags">
+                    <img src="./images/uk.png" alt="uk">
+                    <img src="./images/usa.png" alt="usa">
+                    <img src="./images/canada.png" alt="canada">
+                </div>
             </div>
-
             <div class="languages">
                 <select name="language">
                     <option value="English">English</option>
                     <option value="Urdu">اردو</option>
-                    <option value="Turkish">Türkçe</option>
                 </select>
             </div>
         </nav>
@@ -47,7 +46,13 @@
                 <img src="./images/logo.png" alt="logo" />
             </div>
 
-            <div class="nav_items">
+            <div class="hamburger" id="hamburger-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav_items" id="mobile-nav">
                 <ul>
                     <li>About</li>
                     <li>Services</li>
@@ -56,16 +61,17 @@
                     <li>Bank Details</li>
                     <li class="active_nav">Other Websites</li>
                 </ul>
-                <button class="nav_btn1">BE A SPONSOR</button>
-                <button class="nav_btn2">DONATE NOW</button>
+                <div class="nav_btns">
+                    <button class="nav_btn1">BE A SPONSOR</button>
+                    <button class="nav_btn2">DONATE NOW</button>
+                </div>
             </div>
         </nav>
-        <div class="nav-spacer"></div> <!-- placeholder -->
     </header>
     <!-- NAVBAR ENDS HERE -->
 
     <!-- HERO SECTION STARTS HERE -->
-    <section class="hero_section">
+    <section class="hero_section responsive">
         <div class="hero_text">
             <h1 class="hero_heading1">Welcome to the <span>Saylani</span> Welfare.</h1>
             <h3 class="hero_heading2">Non Governmental Organization in Pakistan.</h3>
@@ -80,42 +86,44 @@
             <p class="hero_p2">underprivileged families in more than 63 areas of day to day lives.</p>
 
             <div class="hero_btn">
-                <button>Explore More —></button>
+                <button>Explore More →</button>
             </div>
         </div>
 
         <div class="hero_image">
-            <img src="./images/hero.png" height="500px" width="500px">
+            <img src="./images/hero.png" >
         </div>
     </section>
     <!-- HERO SECTION ENDS HERE -->
 
     <!-- DONATION SECTION STARTS HERE -->
-    <section class="donation_section">
-        <div class="donation_section1">
-            <button class="donation_btn1">General</button>
-            <input type="text" class="donation_btn2">
-            <button class="donation_btn3">Rs.</button>
-        </div>
+    <section class="responsive">
+        <section class="donation_section">
+            <div class="donation_section1">
+                <button class="donation_btn1">General</button>
+                <input type="text" class="donation_btn2">
+                <button class="donation_btn3">Rs.</button>
+            </div>
 
-        <div class="donation_section2">
-            <span class="donation donation_btn4">Gazzah Support</span>
+            <div class="donation_section2">
+                <span class="donation donation_btn4">Gazzah Support</span>
 
-            <span class="donation donation_btn5">Daily Food</span>
+                <span class="donation donation_btn5">Daily Food</span>
 
-            <span class="donation donation_btn6">Medical</span>
+                <span class="donation donation_btn6">Medical</span>
 
-            <span class="donation donation_btn7">Family Kifalat</span>
+                <span class="donation donation_btn7">Family Kifalat</span>
 
-            <span class="donation donation_btn8">Education</span>
+                <span class="donation donation_btn8">Education</span>
 
-            <span class="donation_btn9">Quick Donate</span>
-        </div>
+                <span class="donation_btn9">Quick Donate</span>
+            </div>
+        </section>
     </section>
     <!-- DONATION SECTION ENDS HERE -->
 
     <!-- CAROUSEL STARTS HERE -->
-    <div id="mainCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div id="mainCarousel" class="carousel slide carousel-fade responsive" data-bs-ride="carousel">
 
         <div class="carousel-indicators">
             <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
@@ -140,39 +148,41 @@
     <!-- CAROUSEL ENDS HERE -->
 
     <!-- WHAT WE ARE DOING SECTION STARTS HERE -->
-    <section class="saylani_works">
-        <h1 class="Doing">What We Are Doing</h1>
-        <div class="saylani_works_boxes">
-            <div class="boxes Welfare">
-                <img src="./images/welfare.png" alt="Welafre">
-                <p>Welfare</p>
+    <section class="responsive">
+        <section class="saylani_works">
+            <h1 class="Doing">What We Are Doing</h1>
+            <div class="saylani_works_boxes">
+                <div class="boxes Welfare">
+                    <img src="./images/welfare.png" alt="Welafre">
+                    <p>Welfare</p>
+                </div>
+                <div class="boxes Medical">
+                    <img src="./images/medical.png" alt="Medical">
+                    <p>Medical</p>
+                </div>
+                <div class="boxes Sadqa">
+                    <img src="./images/sadqah.png" alt="Sadqah">
+                    <p>Online Sadqah</p>
+                </div>
+                <div class="boxes Water">
+                    <img src="./images/water.png" alt="Water">
+                    <p>Clean Water</p>
+                </div>
+                <div class="boxes Education">
+                    <img src="./images/education.png" alt="Education">
+                    <p>Education</p>
+                </div>
+                <div class="boxes Food">
+                    <img src="./images/food.png" alt="Food">
+                    <p>Food</p>
+                </div>
             </div>
-            <div class="boxes Medical">
-                <img src="./images/medical.png" alt="Medical">
-                <p>Medical</p>
-            </div>
-            <div class="boxes Sadqa">
-                <img src="./images/sadqah.png" alt="Sadqah">
-                <p>Online Sadqah</p>
-            </div>
-            <div class="boxes Water">
-                <img src="./images/water.png" alt="Water">
-                <p>Clean Water</p>
-            </div>
-            <div class="boxes Education">
-                <img src="./images/education.png" alt="Education">
-                <p>Education</p>
-            </div>
-            <div class="boxes Food">
-                <img src="./images/food.png" alt="Food">
-                <p>Food</p>
-            </div>
-        </div>
+        </section>
     </section>
     <!-- WHAT WE ARE DOING SECTION ENDS HERE -->
 
     <!-- PROFSSIONAL SECTION STARTS HERE -->
-    <section class="professional_services">
+    <section class="professional_services responsive">
         <div class="pro_services_boxes daily_food">
             <div class="daily_food_text">
                 <h4>Daily Food</h4>
@@ -201,7 +211,7 @@
     <!-- PROFSSIONAL SECTION ENDS HERE -->
 
     <!-- HEPATITIS SECTION STARTS HERE -->
-    <section class="hepatitis_section">
+    <section class="hepatitis_section responsive">
         <div class="CurvePhoto">
             <p>Saylani serve almost 300,000 underprivileged on daily basis</p>
         </div>
@@ -249,7 +259,7 @@
     <!-- HEPATITIS SECTION ENDS HERE -->
 
     <!-- COUNTING SECTION STARTS HERE -->
-    <section class="counting_section">
+    <section class="counting_section responsive">
         <div class="counting_boxes">
 
             <div class="stat_box">
@@ -301,7 +311,7 @@
     <!-- COUNTING SECTION ENDS HERE -->
 
     <!-- TESTIMONIALS SECTION STARTS HERE -->
-    <section class="testimonals_section">
+    <section class="testimonals_section responsive">
         <div class="testimonals_heading">
             <p>Our Testimonials</p>
             <h4>What They Say?</h4>
@@ -351,266 +361,272 @@
     <!-- TESTIMONIALS SECTION ENDS HERE  -->
 
     <!-- MEDIA SECTION STARTS HERE -->
-    <h1 class="MediaUpdates">Media Updates</h1>
-    <section class="video_section container py-5">
-        <div class="row g-4">
+    <section class="video_section_top responsive">
+        <h1 class="MediaUpdates">Media Updates</h1>
+        <section class="video_section container py-5">
+            <div class="row g-4">
 
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video1.png">
-                                <source src="./images/video1.png" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video1.png">
+                                    <source src="./images/video1.png" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video2.png">
-                                <source src="./images/video2.png" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
-                            </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
                         </div>
                     </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Saylani Welfare Trust & KAACIB Job Fair
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
                 </div>
-            </div>
 
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video3.png">
-                                <source src="./images/video3.mp4" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video2.png">
+                                    <source src="./images/video2.png" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video4.png">
-                                <source src="./images/video4.mp4" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
-                            </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Saylani Welfare Trust & KAACIB Job Fair
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
                         </div>
                     </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
                 </div>
-            </div>
 
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video5.png">
-                                <source src="./images/video5.mp4" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video3.png">
+                                    <source src="./images/video3.mp4" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video6.png">
-                                <source src="./images/video6.mp4" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
-                            </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
                         </div>
                     </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
                 </div>
-            </div>
 
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video7.png">
-                                <source src="./images/video7.mp4" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video4.png">
+                                    <source src="./images/video4.mp4" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6">
-                <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
-                    <div class="position-relative">
-                        <span class="badge-date">Mon Sep 22 2025</span>
-                        <div class="video-wrapper">
-                            <video class="card-video-thumb" poster="./images/video8.png">
-                                <source src="./images/video8.mp4" type="video/mp4">
-                            </video>
-                            <div class="play-overlay">
-                                <i class="ri-play-fill"></i>
-                            </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
                         </div>
                     </div>
-                    <div class="card-body">
-                        <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
-                            Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
-                        </h6>
-                        <p class="text-muted small mb-0">#Organisation</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video5.png">
+                                    <source src="./images/video5.mp4" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-        </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video6.png">
+                                    <source src="./images/video6.mp4" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video7.png">
+                                    <source src="./images/video7.mp4" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card shadow-sm h-100 border-0" style="border-radius: 15px; overflow: hidden;">
+                        <div class="position-relative">
+                            <span class="badge-date">Mon Sep 22 2025</span>
+                            <div class="video-wrapper">
+                                <video class="card-video-thumb" poster="./images/video8.png">
+                                    <source src="./images/video8.mp4" type="video/mp4">
+                                </video>
+                                <div class="play-overlay">
+                                    <i class="ri-play-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold" style="color: #1a2b48; font-size: 0.95rem;">
+                                Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashraf IT Park
+                            </h6>
+                            <p class="text-muted small mb-0">#Organisation</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
     </section>
     <!-- MEDIA SECTION ENDS HERE -->
 
     <!-- NEWS SECTION STARTS HERE -->
-    <h1 class="News">News</h1>
-    <section class="MainContainer container py-5">
-        <div class="row g-4">
+    <section class="news_section_top responsive">
+        <h1 class="News">News</h1>
+        <section class="MainContainer container py-5">
+            <div class="row g-4">
 
-            <div class="col-lg-3 col-md-6">
-                <div class="news-card">
-                    <div class="news-image-wrapper">
-                        <img src="./images/news_1.jpg" alt="News 1">
-                        <span class="news-date">Mon Nov 18 2024</span>
-                    </div>
-                    <div class="news-content">
-                        <p>Saylani Delegation Explores Collaboration with TEV..</p>
-                        <div class="news-arrow">
-                            <i class="ri-arrow-right-s-line"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image-wrapper">
+                            <img src="./images/news_1.jpg" alt="News 1">
+                            <span class="news-date">Mon Nov 18 2024</span>
+                        </div>
+                        <div class="news-content">
+                            <p>Saylani Delegation Explores Collaboration with TEV..</p>
+                            <div class="news-arrow">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="col-lg-3 col-md-6">
-                <div class="news-card">
-                    <div class="news-image-wrapper">
-                        <img src="./images/news_2.png" alt="News 1">
-                        <span class="news-date">Mon Nov 18 2024</span>
-                    </div>
-                    <div class="news-content">
-                        <p>Saylani Delegation Explores Collaboration with TEV..</p>
-                        <div class="news-arrow">
-                            <i class="ri-arrow-right-s-line"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image-wrapper">
+                            <img src="./images/news_2.png" alt="News 1">
+                            <span class="news-date">Mon Nov 18 2024</span>
+                        </div>
+                        <div class="news-content">
+                            <p>Saylani Delegation Explores Collaboration with TEV..</p>
+                            <div class="news-arrow">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="col-lg-3 col-md-6">
-                <div class="news-card">
-                    <div class="news-image-wrapper">
-                        <img src="./images/news_3.jpg" alt="News 1">
-                        <span class="news-date">Mon Nov 18 2024</span>
-                    </div>
-                    <div class="news-content">
-                        <p>Saylani Delegation Explores Collaboration with TEV..</p>
-                        <div class="news-arrow">
-                            <i class="ri-arrow-right-s-line"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image-wrapper">
+                            <img src="./images/news_3.jpg" alt="News 1">
+                            <span class="news-date">Mon Nov 18 2024</span>
+                        </div>
+                        <div class="news-content">
+                            <p>Saylani Delegation Explores Collaboration with TEV..</p>
+                            <div class="news-arrow">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="col-lg-3 col-md-6">
-                <div class="news-card">
-                    <div class="news-image-wrapper">
-                        <img src="./images/news_4.jpg" alt="News 1">
-                        <span class="news-date">Mon Nov 18 2024</span>
-                    </div>
-                    <div class="news-content">
-                        <p>Saylani Delegation Explores Collaboration with TEV..</p>
-                        <div class="news-arrow">
-                            <i class="ri-arrow-right-s-line"></i>
+                <div class="col-lg-3 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image-wrapper">
+                            <img src="./images/news_4.jpg" alt="News 1">
+                            <span class="news-date">Mon Nov 18 2024</span>
+                        </div>
+                        <div class="news-content">
+                            <p>Saylani Delegation Explores Collaboration with TEV..</p>
+                            <div class="news-arrow">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
 
-        </div>
+            </div>
+        </section>
     </section>
     <!-- NEWS SECTION ENDS HERE -->
 
     <!-- SAYLANI GUIDE STARTS HERE -->
-    <section class="saylani_guide_section">
-        <div class="saylani_guide">
-            <h1>Saylani Guide</h1>
-            <input type="email" name="email" id="email" placeholder="Enter E-Mail Address">
-            <button>SUBSCRIBE</button>
-        </div>
+    <section class="responsive">
+        <section class="saylani_guide_section">
+            <div class="saylani_guide">
+                <h1>Saylani Guide</h1>
+                <input type="email" name="email" id="email" placeholder="Enter E-Mail Address">
+                <button>SUBSCRIBE</button>
+            </div>
+        </section>
     </section>
     <!-- SAYLANI GUIDE ENDS HERE  -->
 
